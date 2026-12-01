@@ -1,0 +1,24 @@
+storage/*.sqlite
+storage/*.log
+public/uploads/*
+!public/uploads/.gitkeep
+!public/uploads/ps00*.jpg
+!public/uploads/basis-data.jpg
+!public/uploads/boba.jpg
+!public/uploads/kalkulator.jpg
+!public/uploads/kalkulus.jpg
+!public/uploads/kopi-janji.jpg
+!public/uploads/meja-lipat.jpg
+!public/uploads/mie-gacoan.jpg
+!public/uploads/print-skripsi.jpg
+!public/uploads/seblak.jpg
+!public/uploads/udon.jpg
+.env
+storage/bukti/*
+!storage/bukti/.gitkeep
+storage/link.txt
+
+# macOS / editor
+.DS_Store
+.vscode/
+.idea/
